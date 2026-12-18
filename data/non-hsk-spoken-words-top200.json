@@ -1,0 +1,1620 @@
+{
+  "metadata": {
+    "snapshot_date": "2026-12-18",
+    "dictionary_generated_at": "2026-12-15T04:00:38.000Z",
+    "source_study_url": "https://mandacue.com/guides/hsk-3-0-spoken-frequency-study",
+    "total_episodes": 2304,
+    "video_episodes": 1734,
+    "podcast_episodes": 570,
+    "total_creators": 491,
+    "reading_books": 12,
+    "reading_chapters": 120,
+    "unique_headwords": 49745,
+    "total_senses": 49866,
+    "tier_a_headwords": 23991,
+    "tier_b_headwords": 25754,
+    "total_token_occurrences": 2905865
+  },
+  "words": [
+    {
+      "rank": 1,
+      "hanzi": "没",
+      "pinyin": "méi",
+      "gloss_en": "not have, did not",
+      "example_count": 4121,
+      "mandacue_url": "https://mandacue.com/words/%E6%B2%A1"
+    },
+    {
+      "rank": 2,
+      "hanzi": "话",
+      "pinyin": "huà",
+      "gloss_en": "words; speech; language",
+      "example_count": 3883,
+      "mandacue_url": "https://mandacue.com/words/%E8%AF%9D"
+    },
+    {
+      "rank": 3,
+      "hanzi": "播客",
+      "pinyin": "bōkè",
+      "gloss_en": "podcast",
+      "example_count": 1284,
+      "mandacue_url": "https://mandacue.com/words/%E6%92%AD%E5%AE%A2"
+    },
+    {
+      "rank": 4,
+      "hanzi": "美国",
+      "pinyin": "měiguó",
+      "gloss_en": "United States",
+      "example_count": 1133,
+      "mandacue_url": "https://mandacue.com/words/%E7%BE%8E%E5%9B%BD"
+    },
+    {
+      "rank": 5,
+      "hanzi": "呃",
+      "pinyin": "è",
+      "gloss_en": "uh or um",
+      "example_count": 1080,
+      "mandacue_url": "https://mandacue.com/words/%E5%91%83"
+    },
+    {
+      "rank": 6,
+      "hanzi": "啥",
+      "pinyin": "shá",
+      "gloss_en": "what",
+      "example_count": 826,
+      "mandacue_url": "https://mandacue.com/words/%E5%95%A5"
+    },
+    {
+      "rank": 7,
+      "hanzi": "而是",
+      "pinyin": "érshì",
+      "gloss_en": "but rather; on the contrary",
+      "example_count": 735,
+      "mandacue_url": "https://mandacue.com/words/%E8%80%8C%E6%98%AF"
+    },
+    {
+      "rank": 8,
+      "hanzi": "事儿",
+      "pinyin": "shì’ér",
+      "gloss_en": "matter, affair, business",
+      "example_count": 645,
+      "mandacue_url": "https://mandacue.com/words/%E4%BA%8B%E5%84%BF"
+    },
+    {
+      "rank": 9,
+      "hanzi": "蛮",
+      "pinyin": "mán",
+      "gloss_en": "quite; rather",
+      "example_count": 595,
+      "mandacue_url": "https://mandacue.com/words/%E8%9B%AE"
+    },
+    {
+      "rank": 10,
+      "hanzi": "北京",
+      "pinyin": "běijīng",
+      "gloss_en": "Beijing",
+      "example_count": 592,
+      "mandacue_url": "https://mandacue.com/words/%E5%8C%97%E4%BA%AC"
+    },
+    {
+      "rank": 11,
+      "hanzi": "咱",
+      "pinyin": "zán",
+      "gloss_en": "we (inclusive)",
+      "example_count": 567,
+      "mandacue_url": "https://mandacue.com/words/%E5%92%B1"
+    },
+    {
+      "rank": 12,
+      "hanzi": "霸王花",
+      "pinyin": "bàwánghuā",
+      "gloss_en": "Overlord Flower",
+      "example_count": 560,
+      "mandacue_url": "https://mandacue.com/words/%E9%9C%B8%E7%8E%8B%E8%8A%B1"
+    },
+    {
+      "rank": 13,
+      "hanzi": "国内",
+      "pinyin": "guónèi",
+      "gloss_en": "domestic; within China",
+      "example_count": 532,
+      "mandacue_url": "https://mandacue.com/words/%E5%9B%BD%E5%86%85"
+    },
+    {
+      "rank": 14,
+      "hanzi": "妈",
+      "pinyin": "mā",
+      "gloss_en": "mom",
+      "example_count": 478,
+      "mandacue_url": "https://mandacue.com/words/%E5%A6%88"
+    },
+    {
+      "rank": 15,
+      "hanzi": "没错",
+      "pinyin": "méicuò",
+      "gloss_en": "correct or exactly right",
+      "example_count": 477,
+      "mandacue_url": "https://mandacue.com/words/%E6%B2%A1%E9%94%99"
+    },
+    {
+      "rank": 16,
+      "hanzi": "美元",
+      "pinyin": "měiyuán",
+      "gloss_en": "US dollar",
+      "example_count": 473,
+      "mandacue_url": "https://mandacue.com/words/%E7%BE%8E%E5%85%83"
+    },
+    {
+      "rank": 17,
+      "hanzi": "台湾",
+      "pinyin": "táiwān",
+      "gloss_en": "Taiwan",
+      "example_count": 470,
+      "mandacue_url": "https://mandacue.com/words/%E5%8F%B0%E6%B9%BE"
+    },
+    {
+      "rank": 18,
+      "hanzi": "才能",
+      "pinyin": "cáinéng",
+      "gloss_en": "only then can one",
+      "example_count": 448,
+      "mandacue_url": "https://mandacue.com/words/%E6%89%8D%E8%83%BD"
+    },
+    {
+      "rank": 19,
+      "hanzi": "白",
+      "pinyin": "bái",
+      "gloss_en": "white; in vain; free of charge",
+      "example_count": 429,
+      "mandacue_url": "https://mandacue.com/words/%E7%99%BD"
+    },
+    {
+      "rank": 20,
+      "hanzi": "身上",
+      "pinyin": "shēnshàng",
+      "gloss_en": "on one's body, on one's person",
+      "example_count": 415,
+      "mandacue_url": "https://mandacue.com/words/%E8%BA%AB%E4%B8%8A"
+    },
+    {
+      "rank": 21,
+      "hanzi": "哈哈",
+      "pinyin": "hāhā",
+      "gloss_en": "haha",
+      "example_count": 411,
+      "mandacue_url": "https://mandacue.com/words/%E5%93%88%E5%93%88"
+    },
+    {
+      "rank": 22,
+      "hanzi": "杯",
+      "pinyin": "bēi",
+      "gloss_en": "cup, glass",
+      "example_count": 401,
+      "mandacue_url": "https://mandacue.com/words/%E6%9D%AF"
+    },
+    {
+      "rank": 23,
+      "hanzi": "香港",
+      "pinyin": "xiānggǎng",
+      "gloss_en": "Hong Kong",
+      "example_count": 384,
+      "mandacue_url": "https://mandacue.com/words/%E9%A6%99%E6%B8%AF"
+    },
+    {
+      "rank": 24,
+      "hanzi": "英文",
+      "pinyin": "yīngwén",
+      "gloss_en": "English language",
+      "example_count": 383,
+      "mandacue_url": "https://mandacue.com/words/%E8%8B%B1%E6%96%87"
+    },
+    {
+      "rank": 25,
+      "hanzi": "韩国",
+      "pinyin": "hánguó",
+      "gloss_en": "South Korea",
+      "example_count": 377,
+      "mandacue_url": "https://mandacue.com/words/%E9%9F%A9%E5%9B%BD"
+    },
+    {
+      "rank": 26,
+      "hanzi": "各种各样",
+      "pinyin": "gèzhǒnggèyàng",
+      "gloss_en": "all kinds of; various",
+      "example_count": 360,
+      "mandacue_url": "https://mandacue.com/words/%E5%90%84%E7%A7%8D%E5%90%84%E6%A0%B7"
+    },
+    {
+      "rank": 27,
+      "hanzi": "英国",
+      "pinyin": "yīngguó",
+      "gloss_en": "United Kingdom",
+      "example_count": 360,
+      "mandacue_url": "https://mandacue.com/words/%E8%8B%B1%E5%9B%BD"
+    },
+    {
+      "rank": 28,
+      "hanzi": "拜拜",
+      "pinyin": "bàibài",
+      "gloss_en": "bye-bye",
+      "example_count": 358,
+      "mandacue_url": "https://mandacue.com/words/%E6%8B%9C%E6%8B%9C"
+    },
+    {
+      "rank": 29,
+      "hanzi": "英语",
+      "pinyin": "yīngyǔ",
+      "gloss_en": "English language",
+      "example_count": 311,
+      "mandacue_url": "https://mandacue.com/words/%E8%8B%B1%E8%AF%AD"
+    },
+    {
+      "rank": 30,
+      "hanzi": "儿",
+      "pinyin": "ér",
+      "gloss_en": "son",
+      "example_count": 307,
+      "mandacue_url": "https://mandacue.com/words/%E5%84%BF"
+    },
+    {
+      "rank": 31,
+      "hanzi": "之外",
+      "pinyin": "zhīwài",
+      "gloss_en": "beyond, outside of",
+      "example_count": 292,
+      "mandacue_url": "https://mandacue.com/words/%E4%B9%8B%E5%A4%96"
+    },
+    {
+      "rank": 32,
+      "hanzi": "代码",
+      "pinyin": "dàimǎ",
+      "gloss_en": "code",
+      "example_count": 291,
+      "mandacue_url": "https://mandacue.com/words/%E4%BB%A3%E7%A0%81"
+    },
+    {
+      "rank": 33,
+      "hanzi": "微信",
+      "pinyin": "wēixìn",
+      "gloss_en": "WeChat",
+      "example_count": 286,
+      "mandacue_url": "https://mandacue.com/words/%E5%BE%AE%E4%BF%A1"
+    },
+    {
+      "rank": 34,
+      "hanzi": "荷兰",
+      "pinyin": "hélán",
+      "gloss_en": "Netherlands",
+      "example_count": 274,
+      "mandacue_url": "https://mandacue.com/words/%E8%8D%B7%E5%85%B0"
+    },
+    {
+      "rank": 35,
+      "hanzi": "哥",
+      "pinyin": "gē",
+      "gloss_en": "older brother",
+      "example_count": 269,
+      "mandacue_url": "https://mandacue.com/words/%E5%93%A5"
+    },
+    {
+      "rank": 36,
+      "hanzi": "不敢",
+      "pinyin": "bùgǎn",
+      "gloss_en": "dare not",
+      "example_count": 261,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%8D%E6%95%A2"
+    },
+    {
+      "rank": 37,
+      "hanzi": "赚钱",
+      "pinyin": "zhuànqián",
+      "gloss_en": "earn money, make a profit",
+      "example_count": 254,
+      "mandacue_url": "https://mandacue.com/words/%E8%B5%9A%E9%92%B1"
+    },
+    {
+      "rank": 38,
+      "hanzi": "游荡",
+      "pinyin": "yóudàng",
+      "gloss_en": "wander",
+      "example_count": 248,
+      "mandacue_url": "https://mandacue.com/words/%E6%B8%B8%E8%8D%A1"
+    },
+    {
+      "rank": 39,
+      "hanzi": "一步",
+      "pinyin": "yībù",
+      "gloss_en": "one step",
+      "example_count": 244,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%80%E6%AD%A5"
+    },
+    {
+      "rank": 40,
+      "hanzi": "之一",
+      "pinyin": "zhīyī",
+      "gloss_en": "one of",
+      "example_count": 243,
+      "mandacue_url": "https://mandacue.com/words/%E4%B9%8B%E4%B8%80"
+    },
+    {
+      "rank": 41,
+      "hanzi": "德国",
+      "pinyin": "déguó",
+      "gloss_en": "Germany",
+      "example_count": 241,
+      "mandacue_url": "https://mandacue.com/words/%E5%BE%B7%E5%9B%BD"
+    },
+    {
+      "rank": 42,
+      "hanzi": "一份",
+      "pinyin": "yīfèn",
+      "gloss_en": "a portion; a copy; a share",
+      "example_count": 240,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%80%E4%BB%BD"
+    },
+    {
+      "rank": 43,
+      "hanzi": "句话",
+      "pinyin": "jùhuà",
+      "gloss_en": "a sentence (often used with a quantifier)",
+      "example_count": 235,
+      "mandacue_url": "https://mandacue.com/words/%E5%8F%A5%E8%AF%9D"
+    },
+    {
+      "rank": 44,
+      "hanzi": "游荡者",
+      "pinyin": "yóudàngzhě",
+      "gloss_en": "wanderer",
+      "example_count": 233,
+      "mandacue_url": "https://mandacue.com/words/%E6%B8%B8%E8%8D%A1%E8%80%85"
+    },
+    {
+      "rank": 45,
+      "hanzi": "特朗普",
+      "pinyin": "tèlǎngpǔ",
+      "gloss_en": "Trump",
+      "example_count": 233,
+      "mandacue_url": "https://mandacue.com/words/%E7%89%B9%E6%9C%97%E6%99%AE"
+    },
+    {
+      "rank": 46,
+      "hanzi": "爸",
+      "pinyin": "bà",
+      "gloss_en": "dad",
+      "example_count": 225,
+      "mandacue_url": "https://mandacue.com/words/%E7%88%B8"
+    },
+    {
+      "rank": 47,
+      "hanzi": "相当于",
+      "pinyin": "xiāngdāngyú",
+      "gloss_en": "equivalent to",
+      "example_count": 222,
+      "mandacue_url": "https://mandacue.com/words/%E7%9B%B8%E5%BD%93%E4%BA%8E"
+    },
+    {
+      "rank": 48,
+      "hanzi": "哎呦",
+      "pinyin": "āiyōu",
+      "gloss_en": "ouch; oh my",
+      "example_count": 219,
+      "mandacue_url": "https://mandacue.com/words/%E5%93%8E%E5%91%A6"
+    },
+    {
+      "rank": 49,
+      "hanzi": "开源",
+      "pinyin": "kāiyuán",
+      "gloss_en": "open-source",
+      "example_count": 210,
+      "mandacue_url": "https://mandacue.com/words/%E5%BC%80%E6%BA%90"
+    },
+    {
+      "rank": 50,
+      "hanzi": "叔",
+      "pinyin": "shū",
+      "gloss_en": "father's younger brother, uncle",
+      "example_count": 204,
+      "mandacue_url": "https://mandacue.com/words/%E5%8F%94"
+    },
+    {
+      "rank": 51,
+      "hanzi": "干嘛",
+      "pinyin": "gānma",
+      "gloss_en": "what are you doing; why",
+      "example_count": 198,
+      "mandacue_url": "https://mandacue.com/words/%E5%B9%B2%E5%98%9B"
+    },
+    {
+      "rank": 52,
+      "hanzi": "一场",
+      "pinyin": "yīchǎng",
+      "gloss_en": "a (measure word for events)",
+      "example_count": 194,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%80%E5%9C%BA"
+    },
+    {
+      "rank": 53,
+      "hanzi": "王",
+      "pinyin": "wáng",
+      "gloss_en": "king or monarch; a common surname",
+      "example_count": 194,
+      "mandacue_url": "https://mandacue.com/words/%E7%8E%8B"
+    },
+    {
+      "rank": 54,
+      "hanzi": "安娜",
+      "pinyin": "ānnà",
+      "gloss_en": "Anna",
+      "example_count": 192,
+      "mandacue_url": "https://mandacue.com/words/%E5%AE%89%E5%A8%9C"
+    },
+    {
+      "rank": 55,
+      "hanzi": "马克",
+      "pinyin": "mǎkè",
+      "gloss_en": "Mark (name or currency)",
+      "example_count": 188,
+      "mandacue_url": "https://mandacue.com/words/%E9%A9%AC%E5%85%8B"
+    },
+    {
+      "rank": 56,
+      "hanzi": "云南",
+      "pinyin": "yúnnán",
+      "gloss_en": "Yunnan",
+      "example_count": 186,
+      "mandacue_url": "https://mandacue.com/words/%E4%BA%91%E5%8D%97"
+    },
+    {
+      "rank": 57,
+      "hanzi": "咋",
+      "pinyin": "zǎ",
+      "gloss_en": "how",
+      "example_count": 186,
+      "mandacue_url": "https://mandacue.com/words/%E5%92%8B"
+    },
+    {
+      "rank": 58,
+      "hanzi": "本期",
+      "pinyin": "běnqī",
+      "gloss_en": "this episode; current issue",
+      "example_count": 185,
+      "mandacue_url": "https://mandacue.com/words/%E6%9C%AC%E6%9C%9F"
+    },
+    {
+      "rank": 59,
+      "hanzi": "天津",
+      "pinyin": "tiānjīn",
+      "gloss_en": "Tianjin",
+      "example_count": 180,
+      "mandacue_url": "https://mandacue.com/words/%E5%A4%A9%E6%B4%A5"
+    },
+    {
+      "rank": 60,
+      "hanzi": "味儿",
+      "pinyin": "wèi’ér",
+      "gloss_en": "flavor",
+      "example_count": 176,
+      "mandacue_url": "https://mandacue.com/words/%E5%91%B3%E5%84%BF"
+    },
+    {
+      "rank": 61,
+      "hanzi": "算力",
+      "pinyin": "suànlì",
+      "gloss_en": "computing power",
+      "example_count": 176,
+      "mandacue_url": "https://mandacue.com/words/%E7%AE%97%E5%8A%9B"
+    },
+    {
+      "rank": 62,
+      "hanzi": "法国",
+      "pinyin": "fǎguó",
+      "gloss_en": "France",
+      "example_count": 174,
+      "mandacue_url": "https://mandacue.com/words/%E6%B3%95%E5%9B%BD"
+    },
+    {
+      "rank": 63,
+      "hanzi": "桌面",
+      "pinyin": "zhuōmiàn",
+      "gloss_en": "tabletop, desktop (computer)",
+      "example_count": 168,
+      "mandacue_url": "https://mandacue.com/words/%E6%A1%8C%E9%9D%A2"
+    },
+    {
+      "rank": 64,
+      "hanzi": "某种",
+      "pinyin": "mǒuzhǒng",
+      "gloss_en": "some kind of; a certain",
+      "example_count": 166,
+      "mandacue_url": "https://mandacue.com/words/%E6%9F%90%E7%A7%8D"
+    },
+    {
+      "rank": 65,
+      "hanzi": "下期",
+      "pinyin": "xiàqī",
+      "gloss_en": "next episode",
+      "example_count": 164,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%8B%E6%9C%9F"
+    },
+    {
+      "rank": 66,
+      "hanzi": "剩下",
+      "pinyin": "shèngxià",
+      "gloss_en": "to be left over; to remain",
+      "example_count": 163,
+      "mandacue_url": "https://mandacue.com/words/%E5%89%A9%E4%B8%8B"
+    },
+    {
+      "rank": 67,
+      "hanzi": "大叔",
+      "pinyin": "dàshū",
+      "gloss_en": "middle-aged man; uncle",
+      "example_count": 163,
+      "mandacue_url": "https://mandacue.com/words/%E5%A4%A7%E5%8F%94"
+    },
+    {
+      "rank": 68,
+      "hanzi": "屏",
+      "pinyin": "píng",
+      "gloss_en": "hold (breath), suppress",
+      "example_count": 162,
+      "mandacue_url": "https://mandacue.com/words/%E5%B1%8F"
+    },
+    {
+      "rank": 69,
+      "hanzi": "智能体",
+      "pinyin": "zhìnéngtǐ",
+      "gloss_en": "intelligent agent",
+      "example_count": 162,
+      "mandacue_url": "https://mandacue.com/words/%E6%99%BA%E8%83%BD%E4%BD%93"
+    },
+    {
+      "rank": 70,
+      "hanzi": "另一",
+      "pinyin": "lìngyī",
+      "gloss_en": "another, the other",
+      "example_count": 161,
+      "mandacue_url": "https://mandacue.com/words/%E5%8F%A6%E4%B8%80"
+    },
+    {
+      "rank": 71,
+      "hanzi": "文本",
+      "pinyin": "wénběn",
+      "gloss_en": "text; document",
+      "example_count": 160,
+      "mandacue_url": "https://mandacue.com/words/%E6%96%87%E6%9C%AC"
+    },
+    {
+      "rank": 72,
+      "hanzi": "一套",
+      "pinyin": "yītào",
+      "gloss_en": "a set; a routine",
+      "example_count": 159,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%80%E5%A5%97"
+    },
+    {
+      "rank": 73,
+      "hanzi": "房",
+      "pinyin": "fáng",
+      "gloss_en": "house, room, building",
+      "example_count": 159,
+      "mandacue_url": "https://mandacue.com/words/%E6%88%BF"
+    },
+    {
+      "rank": 74,
+      "hanzi": "之类",
+      "pinyin": "zhīlèi",
+      "gloss_en": "and the like, such as",
+      "example_count": 158,
+      "mandacue_url": "https://mandacue.com/words/%E4%B9%8B%E7%B1%BB"
+    },
+    {
+      "rank": 75,
+      "hanzi": "成了",
+      "pinyin": "chéngle",
+      "gloss_en": "has become",
+      "example_count": 158,
+      "mandacue_url": "https://mandacue.com/words/%E6%88%90%E4%BA%86"
+    },
+    {
+      "rank": 76,
+      "hanzi": "架构",
+      "pinyin": "jiàgòu",
+      "gloss_en": "architecture, framework",
+      "example_count": 158,
+      "mandacue_url": "https://mandacue.com/words/%E6%9E%B6%E6%9E%84"
+    },
+    {
+      "rank": 77,
+      "hanzi": "心中",
+      "pinyin": "xīnzhōng",
+      "gloss_en": "in heart, in mind",
+      "example_count": 157,
+      "mandacue_url": "https://mandacue.com/words/%E5%BF%83%E4%B8%AD"
+    },
+    {
+      "rank": 78,
+      "hanzi": "武王",
+      "pinyin": "wǔwáng",
+      "gloss_en": "King Wu of Zhou",
+      "example_count": 156,
+      "mandacue_url": "https://mandacue.com/words/%E6%AD%A6%E7%8E%8B"
+    },
+    {
+      "rank": 79,
+      "hanzi": "华为",
+      "pinyin": "huáwèi",
+      "gloss_en": "Huawei (tech company)",
+      "example_count": 152,
+      "mandacue_url": "https://mandacue.com/words/%E5%8D%8E%E4%B8%BA"
+    },
+    {
+      "rank": 80,
+      "hanzi": "当做",
+      "pinyin": "dàngzuò",
+      "gloss_en": "treat as, regard as",
+      "example_count": 152,
+      "mandacue_url": "https://mandacue.com/words/%E5%BD%93%E5%81%9A"
+    },
+    {
+      "rank": 81,
+      "hanzi": "意大利",
+      "pinyin": "yìdàlì",
+      "gloss_en": "Italy",
+      "example_count": 150,
+      "mandacue_url": "https://mandacue.com/words/%E6%84%8F%E5%A4%A7%E5%88%A9"
+    },
+    {
+      "rank": 82,
+      "hanzi": "全国",
+      "pinyin": "quánguó",
+      "gloss_en": "nationwide; the whole country",
+      "example_count": 148,
+      "mandacue_url": "https://mandacue.com/words/%E5%85%A8%E5%9B%BD"
+    },
+    {
+      "rank": 83,
+      "hanzi": "剧",
+      "pinyin": "jù",
+      "gloss_en": "drama, show",
+      "example_count": 148,
+      "mandacue_url": "https://mandacue.com/words/%E5%89%A7"
+    },
+    {
+      "rank": 84,
+      "hanzi": "型",
+      "pinyin": "xíng",
+      "gloss_en": "type, model, or style",
+      "example_count": 148,
+      "mandacue_url": "https://mandacue.com/words/%E5%9E%8B"
+    },
+    {
+      "rank": 85,
+      "hanzi": "档",
+      "pinyin": "dàng",
+      "gloss_en": "tier, grade, or level",
+      "example_count": 148,
+      "mandacue_url": "https://mandacue.com/words/%E6%A1%A3"
+    },
+    {
+      "rank": 86,
+      "hanzi": "疫情",
+      "pinyin": "yìqíng",
+      "gloss_en": "epidemic, pandemic situation",
+      "example_count": 148,
+      "mandacue_url": "https://mandacue.com/words/%E7%96%AB%E6%83%85"
+    },
+    {
+      "rank": 87,
+      "hanzi": "爸妈",
+      "pinyin": "bàmā",
+      "gloss_en": "parents",
+      "example_count": 146,
+      "mandacue_url": "https://mandacue.com/words/%E7%88%B8%E5%A6%88"
+    },
+    {
+      "rank": 88,
+      "hanzi": "春节",
+      "pinyin": "chūnjié",
+      "gloss_en": "Spring Festival; Chinese New Year",
+      "example_count": 145,
+      "mandacue_url": "https://mandacue.com/words/%E6%98%A5%E8%8A%82"
+    },
+    {
+      "rank": 89,
+      "hanzi": "纽约",
+      "pinyin": "niǔyuē",
+      "gloss_en": "New York",
+      "example_count": 145,
+      "mandacue_url": "https://mandacue.com/words/%E7%BA%BD%E7%BA%A6"
+    },
+    {
+      "rank": 90,
+      "hanzi": "瓶",
+      "pinyin": "píng",
+      "gloss_en": "bottle",
+      "example_count": 144,
+      "mandacue_url": "https://mandacue.com/words/%E7%93%B6"
+    },
+    {
+      "rank": 91,
+      "hanzi": "像素",
+      "pinyin": "xiàngsù",
+      "gloss_en": "pixel",
+      "example_count": 143,
+      "mandacue_url": "https://mandacue.com/words/%E5%83%8F%E7%B4%A0"
+    },
+    {
+      "rank": 92,
+      "hanzi": "现",
+      "pinyin": "xiàn",
+      "gloss_en": "now, current",
+      "example_count": 141,
+      "mandacue_url": "https://mandacue.com/words/%E7%8E%B0"
+    },
+    {
+      "rank": 93,
+      "hanzi": "听友",
+      "pinyin": "tīngyǒu",
+      "gloss_en": "listener friend",
+      "example_count": 140,
+      "mandacue_url": "https://mandacue.com/words/%E5%90%AC%E5%8F%8B"
+    },
+    {
+      "rank": 94,
+      "hanzi": "姐",
+      "pinyin": "jiě",
+      "gloss_en": "older sister",
+      "example_count": 139,
+      "mandacue_url": "https://mandacue.com/words/%E5%A7%90"
+    },
+    {
+      "rank": 95,
+      "hanzi": "大哥",
+      "pinyin": "dàgē",
+      "gloss_en": "eldest brother; bro (informal term of address)",
+      "example_count": 138,
+      "mandacue_url": "https://mandacue.com/words/%E5%A4%A7%E5%93%A5"
+    },
+    {
+      "rank": 96,
+      "hanzi": "成都",
+      "pinyin": "chéngdū",
+      "gloss_en": "Chengdu (capital of Sichuan province)",
+      "example_count": 138,
+      "mandacue_url": "https://mandacue.com/words/%E6%88%90%E9%83%BD"
+    },
+    {
+      "rank": 97,
+      "hanzi": "某个",
+      "pinyin": "mǒugè",
+      "gloss_en": "a certain; some",
+      "example_count": 138,
+      "mandacue_url": "https://mandacue.com/words/%E6%9F%90%E4%B8%AA"
+    },
+    {
+      "rank": 98,
+      "hanzi": "香味",
+      "pinyin": "xiāngwèi",
+      "gloss_en": "aroma, fragrance",
+      "example_count": 138,
+      "mandacue_url": "https://mandacue.com/words/%E9%A6%99%E5%91%B3"
+    },
+    {
+      "rank": 99,
+      "hanzi": "算法",
+      "pinyin": "suànfǎ",
+      "gloss_en": "algorithm",
+      "example_count": 136,
+      "mandacue_url": "https://mandacue.com/words/%E7%AE%97%E6%B3%95"
+    },
+    {
+      "rank": 100,
+      "hanzi": "食材",
+      "pinyin": "shícái",
+      "gloss_en": "ingredients",
+      "example_count": 135,
+      "mandacue_url": "https://mandacue.com/words/%E9%A3%9F%E6%9D%90"
+    },
+    {
+      "rank": 101,
+      "hanzi": "深圳",
+      "pinyin": "shēnzhèn",
+      "gloss_en": "Shenzhen",
+      "example_count": 134,
+      "mandacue_url": "https://mandacue.com/words/%E6%B7%B1%E5%9C%B3"
+    },
+    {
+      "rank": 102,
+      "hanzi": "机",
+      "pinyin": "jī",
+      "gloss_en": "machine; plane; device",
+      "example_count": 133,
+      "mandacue_url": "https://mandacue.com/words/%E6%9C%BA"
+    },
+    {
+      "rank": 103,
+      "hanzi": "活着",
+      "pinyin": "huózhe",
+      "gloss_en": "alive",
+      "example_count": 133,
+      "mandacue_url": "https://mandacue.com/words/%E6%B4%BB%E7%9D%80"
+    },
+    {
+      "rank": 104,
+      "hanzi": "帧",
+      "pinyin": "zhēn",
+      "gloss_en": "frame (in video or animation)",
+      "example_count": 132,
+      "mandacue_url": "https://mandacue.com/words/%E5%B8%A7"
+    },
+    {
+      "rank": 105,
+      "hanzi": "金",
+      "pinyin": "jīn",
+      "gloss_en": "gold; money; finance",
+      "example_count": 132,
+      "mandacue_url": "https://mandacue.com/words/%E9%87%91"
+    },
+    {
+      "rank": 106,
+      "hanzi": "一片",
+      "pinyin": "yīpiàn",
+      "gloss_en": "a slice, a patch, or a stretch of",
+      "example_count": 130,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%80%E7%89%87"
+    },
+    {
+      "rank": 107,
+      "hanzi": "主",
+      "pinyin": "zhǔ",
+      "gloss_en": "master, owner, creator, Lord",
+      "example_count": 130,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%BB"
+    },
+    {
+      "rank": 108,
+      "hanzi": "鸡汤",
+      "pinyin": "jītāng",
+      "gloss_en": "chicken soup",
+      "example_count": 130,
+      "mandacue_url": "https://mandacue.com/words/%E9%B8%A1%E6%B1%A4"
+    },
+    {
+      "rank": 109,
+      "hanzi": "男主",
+      "pinyin": "nánzhǔ",
+      "gloss_en": "male lead",
+      "example_count": 129,
+      "mandacue_url": "https://mandacue.com/words/%E7%94%B7%E4%B8%BB"
+    },
+    {
+      "rank": 110,
+      "hanzi": "硅谷",
+      "pinyin": "guīgǔ",
+      "gloss_en": "Silicon Valley",
+      "example_count": 129,
+      "mandacue_url": "https://mandacue.com/words/%E7%A1%85%E8%B0%B7"
+    },
+    {
+      "rank": 111,
+      "hanzi": "瓜",
+      "pinyin": "guā",
+      "gloss_en": "melon or gourd",
+      "example_count": 128,
+      "mandacue_url": "https://mandacue.com/words/%E7%93%9C"
+    },
+    {
+      "rank": 112,
+      "hanzi": "交给",
+      "pinyin": "jiāogěi",
+      "gloss_en": "to hand over",
+      "example_count": 126,
+      "mandacue_url": "https://mandacue.com/words/%E4%BA%A4%E7%BB%99"
+    },
+    {
+      "rank": 113,
+      "hanzi": "今晚",
+      "pinyin": "jīnwǎn",
+      "gloss_en": "tonight",
+      "example_count": 126,
+      "mandacue_url": "https://mandacue.com/words/%E4%BB%8A%E6%99%9A"
+    },
+    {
+      "rank": 114,
+      "hanzi": "立马",
+      "pinyin": "lìmǎ",
+      "gloss_en": "immediately",
+      "example_count": 126,
+      "mandacue_url": "https://mandacue.com/words/%E7%AB%8B%E9%A9%AC"
+    },
+    {
+      "rank": 115,
+      "hanzi": "付费",
+      "pinyin": "fùfèi",
+      "gloss_en": "payment, paid",
+      "example_count": 125,
+      "mandacue_url": "https://mandacue.com/words/%E4%BB%98%E8%B4%B9"
+    },
+    {
+      "rank": 116,
+      "hanzi": "博客",
+      "pinyin": "bókè",
+      "gloss_en": "blog",
+      "example_count": 125,
+      "mandacue_url": "https://mandacue.com/words/%E5%8D%9A%E5%AE%A2"
+    },
+    {
+      "rank": 117,
+      "hanzi": "嗨",
+      "pinyin": "hēi",
+      "gloss_en": "hi",
+      "example_count": 125,
+      "mandacue_url": "https://mandacue.com/words/%E5%97%A8"
+    },
+    {
+      "rank": 118,
+      "hanzi": "上线",
+      "pinyin": "shàngxiàn",
+      "gloss_en": "go live or launch",
+      "example_count": 123,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%8A%E7%BA%BF"
+    },
+    {
+      "rank": 119,
+      "hanzi": "波",
+      "pinyin": "bō",
+      "gloss_en": "wave",
+      "example_count": 123,
+      "mandacue_url": "https://mandacue.com/words/%E6%B3%A2"
+    },
+    {
+      "rank": 120,
+      "hanzi": "一部",
+      "pinyin": "yībù",
+      "gloss_en": "a",
+      "example_count": 121,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%80%E9%83%A8"
+    },
+    {
+      "rank": 121,
+      "hanzi": "泰国",
+      "pinyin": "tàiguó",
+      "gloss_en": "Thailand",
+      "example_count": 121,
+      "mandacue_url": "https://mandacue.com/words/%E6%B3%B0%E5%9B%BD"
+    },
+    {
+      "rank": 122,
+      "hanzi": "之下",
+      "pinyin": "zhīxià",
+      "gloss_en": "under; beneath",
+      "example_count": 120,
+      "mandacue_url": "https://mandacue.com/words/%E4%B9%8B%E4%B8%8B"
+    },
+    {
+      "rank": 123,
+      "hanzi": "户口",
+      "pinyin": "hùkǒu",
+      "gloss_en": "registered permanent residence",
+      "example_count": 120,
+      "mandacue_url": "https://mandacue.com/words/%E6%88%B7%E5%8F%A3"
+    },
+    {
+      "rank": 124,
+      "hanzi": "莫布谷",
+      "pinyin": "mòbùgǔ",
+      "gloss_en": "Mogu",
+      "example_count": 120,
+      "mandacue_url": "https://mandacue.com/words/%E8%8E%AB%E5%B8%83%E8%B0%B7"
+    },
+    {
+      "rank": 125,
+      "hanzi": "谷歌",
+      "pinyin": "gǔgē",
+      "gloss_en": "Google",
+      "example_count": 120,
+      "mandacue_url": "https://mandacue.com/words/%E8%B0%B7%E6%AD%8C"
+    },
+    {
+      "rank": 126,
+      "hanzi": "一期",
+      "pinyin": "yīqī",
+      "gloss_en": "one episode or one phase",
+      "example_count": 119,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%80%E6%9C%9F"
+    },
+    {
+      "rank": 127,
+      "hanzi": "替代",
+      "pinyin": "tìdài",
+      "gloss_en": "replace",
+      "example_count": 119,
+      "mandacue_url": "https://mandacue.com/words/%E6%9B%BF%E4%BB%A3"
+    },
+    {
+      "rank": 128,
+      "hanzi": "什么样",
+      "pinyin": "shénmeyàng",
+      "gloss_en": "what kind; what sort",
+      "example_count": 118,
+      "mandacue_url": "https://mandacue.com/words/%E4%BB%80%E4%B9%88%E6%A0%B7"
+    },
+    {
+      "rank": 129,
+      "hanzi": "参数",
+      "pinyin": "cānshù",
+      "gloss_en": "parameter",
+      "example_count": 118,
+      "mandacue_url": "https://mandacue.com/words/%E5%8F%82%E6%95%B0"
+    },
+    {
+      "rank": 130,
+      "hanzi": "呗",
+      "pinyin": "bài",
+      "gloss_en": "indicates an obvious suggestion or resignation",
+      "example_count": 118,
+      "mandacue_url": "https://mandacue.com/words/%E5%91%97"
+    },
+    {
+      "rank": 131,
+      "hanzi": "广东",
+      "pinyin": "guǎngdōng",
+      "gloss_en": "Guangdong province",
+      "example_count": 118,
+      "mandacue_url": "https://mandacue.com/words/%E5%B9%BF%E4%B8%9C"
+    },
+    {
+      "rank": 132,
+      "hanzi": "李",
+      "pinyin": "lǐ",
+      "gloss_en": "plum, Li (surname)",
+      "example_count": 118,
+      "mandacue_url": "https://mandacue.com/words/%E6%9D%8E"
+    },
+    {
+      "rank": 133,
+      "hanzi": "盒",
+      "pinyin": "hé",
+      "gloss_en": "box; case",
+      "example_count": 118,
+      "mandacue_url": "https://mandacue.com/words/%E7%9B%92"
+    },
+    {
+      "rank": 134,
+      "hanzi": "而言",
+      "pinyin": "éryán",
+      "gloss_en": "speaking of",
+      "example_count": 118,
+      "mandacue_url": "https://mandacue.com/words/%E8%80%8C%E8%A8%80"
+    },
+    {
+      "rank": 135,
+      "hanzi": "日语",
+      "pinyin": "rìyǔ",
+      "gloss_en": "Japanese language",
+      "example_count": 116,
+      "mandacue_url": "https://mandacue.com/words/%E6%97%A5%E8%AF%AD"
+    },
+    {
+      "rank": 136,
+      "hanzi": "时区",
+      "pinyin": "shíqū",
+      "gloss_en": "time zone",
+      "example_count": 116,
+      "mandacue_url": "https://mandacue.com/words/%E6%97%B6%E5%8C%BA"
+    },
+    {
+      "rank": 137,
+      "hanzi": "香菜",
+      "pinyin": "xiāngcài",
+      "gloss_en": "cilantro, coriander",
+      "example_count": 116,
+      "mandacue_url": "https://mandacue.com/words/%E9%A6%99%E8%8F%9C"
+    },
+    {
+      "rank": 138,
+      "hanzi": "呐",
+      "pinyin": "nà",
+      "gloss_en": "exclamatory particle",
+      "example_count": 115,
+      "mandacue_url": "https://mandacue.com/words/%E5%91%90"
+    },
+    {
+      "rank": 139,
+      "hanzi": "美女",
+      "pinyin": "měinǚ",
+      "gloss_en": "pretty woman",
+      "example_count": 115,
+      "mandacue_url": "https://mandacue.com/words/%E7%BE%8E%E5%A5%B3"
+    },
+    {
+      "rank": 140,
+      "hanzi": "不停",
+      "pinyin": "bùtíng",
+      "gloss_en": "nonstop; continuous",
+      "example_count": 114,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%8D%E5%81%9C"
+    },
+    {
+      "rank": 141,
+      "hanzi": "脱口秀",
+      "pinyin": "tuōkǒuxiù",
+      "gloss_en": "talk show",
+      "example_count": 114,
+      "mandacue_url": "https://mandacue.com/words/%E8%84%B1%E5%8F%A3%E7%A7%80"
+    },
+    {
+      "rank": 142,
+      "hanzi": "候",
+      "pinyin": "hòu",
+      "gloss_en": "time; season; period",
+      "example_count": 113,
+      "mandacue_url": "https://mandacue.com/words/%E5%80%99"
+    },
+    {
+      "rank": 143,
+      "hanzi": "黄仁勋",
+      "pinyin": "huángrénxūn",
+      "gloss_en": "Jensen Huang",
+      "example_count": 113,
+      "mandacue_url": "https://mandacue.com/words/%E9%BB%84%E4%BB%81%E5%8B%8B"
+    },
+    {
+      "rank": 144,
+      "hanzi": "觉",
+      "pinyin": "jiào",
+      "gloss_en": "sleep",
+      "example_count": 112,
+      "mandacue_url": "https://mandacue.com/words/%E8%A7%89"
+    },
+    {
+      "rank": 145,
+      "hanzi": "宝宝",
+      "pinyin": "bǎobao",
+      "gloss_en": "baby",
+      "example_count": 111,
+      "mandacue_url": "https://mandacue.com/words/%E5%AE%9D%E5%AE%9D"
+    },
+    {
+      "rank": 146,
+      "hanzi": "碰到",
+      "pinyin": "pèngdào",
+      "gloss_en": "touch",
+      "example_count": 110,
+      "mandacue_url": "https://mandacue.com/words/%E7%A2%B0%E5%88%B0"
+    },
+    {
+      "rank": 147,
+      "hanzi": "伦敦",
+      "pinyin": "lúndūn",
+      "gloss_en": "London",
+      "example_count": 109,
+      "mandacue_url": "https://mandacue.com/words/%E4%BC%A6%E6%95%A6"
+    },
+    {
+      "rank": 148,
+      "hanzi": "体",
+      "pinyin": "tǐ",
+      "gloss_en": "body, entity, form",
+      "example_count": 109,
+      "mandacue_url": "https://mandacue.com/words/%E4%BD%93"
+    },
+    {
+      "rank": 149,
+      "hanzi": "幺",
+      "pinyin": "yāo",
+      "gloss_en": "number one",
+      "example_count": 109,
+      "mandacue_url": "https://mandacue.com/words/%E5%B9%BA"
+    },
+    {
+      "rank": 150,
+      "hanzi": "一眼",
+      "pinyin": "yīyǎn",
+      "gloss_en": "at a glance, in one look",
+      "example_count": 108,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%80%E7%9C%BC"
+    },
+    {
+      "rank": 151,
+      "hanzi": "广州",
+      "pinyin": "guǎngzhōu",
+      "gloss_en": "Guangzhou (city)",
+      "example_count": 107,
+      "mandacue_url": "https://mandacue.com/words/%E5%B9%BF%E5%B7%9E"
+    },
+    {
+      "rank": 152,
+      "hanzi": "俄罗斯",
+      "pinyin": "éluósī",
+      "gloss_en": "Russia",
+      "example_count": 106,
+      "mandacue_url": "https://mandacue.com/words/%E4%BF%84%E7%BD%97%E6%96%AF"
+    },
+    {
+      "rank": 153,
+      "hanzi": "各样",
+      "pinyin": "gèyàng",
+      "gloss_en": "various; all kinds of",
+      "example_count": 106,
+      "mandacue_url": "https://mandacue.com/words/%E5%90%84%E6%A0%B7"
+    },
+    {
+      "rank": 154,
+      "hanzi": "嘞",
+      "pinyin": "lē",
+      "gloss_en": "modal particle for emphasis",
+      "example_count": 106,
+      "mandacue_url": "https://mandacue.com/words/%E5%98%9E"
+    },
+    {
+      "rank": 155,
+      "hanzi": "巨",
+      "pinyin": "jù",
+      "gloss_en": "extremely, huge",
+      "example_count": 106,
+      "mandacue_url": "https://mandacue.com/words/%E5%B7%A8"
+    },
+    {
+      "rank": 156,
+      "hanzi": "有所",
+      "pinyin": "yǒusuǒ",
+      "gloss_en": "to some extent; somewhat",
+      "example_count": 105,
+      "mandacue_url": "https://mandacue.com/words/%E6%9C%89%E6%89%80"
+    },
+    {
+      "rank": 157,
+      "hanzi": "桌",
+      "pinyin": "zhuō",
+      "gloss_en": "table",
+      "example_count": 105,
+      "mandacue_url": "https://mandacue.com/words/%E6%A1%8C"
+    },
+    {
+      "rank": 158,
+      "hanzi": "金钟罩",
+      "pinyin": "jīnzhōngzhào",
+      "gloss_en": "golden bell cover",
+      "example_count": 105,
+      "mandacue_url": "https://mandacue.com/words/%E9%87%91%E9%92%9F%E7%BD%A9"
+    },
+    {
+      "rank": 159,
+      "hanzi": "音频",
+      "pinyin": "yīnpín",
+      "gloss_en": "audio",
+      "example_count": 105,
+      "mandacue_url": "https://mandacue.com/words/%E9%9F%B3%E9%A2%91"
+    },
+    {
+      "rank": 160,
+      "hanzi": "一台",
+      "pinyin": "yītái",
+      "gloss_en": "one (measure word for machines/performances)",
+      "example_count": 104,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%80%E5%8F%B0"
+    },
+    {
+      "rank": 161,
+      "hanzi": "没什么",
+      "pinyin": "méishénme",
+      "gloss_en": "nothing much; it's nothing",
+      "example_count": 104,
+      "mandacue_url": "https://mandacue.com/words/%E6%B2%A1%E4%BB%80%E4%B9%88"
+    },
+    {
+      "rank": 162,
+      "hanzi": "英伟达",
+      "pinyin": "yīngwěidá",
+      "gloss_en": "Nvidia (tech company)",
+      "example_count": 103,
+      "mandacue_url": "https://mandacue.com/words/%E8%8B%B1%E4%BC%9F%E8%BE%BE"
+    },
+    {
+      "rank": 163,
+      "hanzi": "喽",
+      "pinyin": "lou",
+      "gloss_en": "particle indicating a change of state or reminder",
+      "example_count": 102,
+      "mandacue_url": "https://mandacue.com/words/%E5%96%BD"
+    },
+    {
+      "rank": 164,
+      "hanzi": "四川",
+      "pinyin": "sìchuān",
+      "gloss_en": "Sichuan province",
+      "example_count": 102,
+      "mandacue_url": "https://mandacue.com/words/%E5%9B%9B%E5%B7%9D"
+    },
+    {
+      "rank": 165,
+      "hanzi": "女主",
+      "pinyin": "nǚzhǔ",
+      "gloss_en": "heroine",
+      "example_count": 101,
+      "mandacue_url": "https://mandacue.com/words/%E5%A5%B3%E4%B8%BB"
+    },
+    {
+      "rank": 166,
+      "hanzi": "抓住",
+      "pinyin": "zhuāzhù",
+      "gloss_en": "grab; seize; catch",
+      "example_count": 101,
+      "mandacue_url": "https://mandacue.com/words/%E6%8A%93%E4%BD%8F"
+    },
+    {
+      "rank": 167,
+      "hanzi": "迭代",
+      "pinyin": "diédài",
+      "gloss_en": "to iterate",
+      "example_count": 101,
+      "mandacue_url": "https://mandacue.com/words/%E8%BF%AD%E4%BB%A3"
+    },
+    {
+      "rank": 168,
+      "hanzi": "谷",
+      "pinyin": "gǔ",
+      "gloss_en": "valley; grain",
+      "example_count": 100,
+      "mandacue_url": "https://mandacue.com/words/%E8%B0%B7"
+    },
+    {
+      "rank": 169,
+      "hanzi": "赛道",
+      "pinyin": "sàidào",
+      "gloss_en": "track, racing course, industry sector",
+      "example_count": 100,
+      "mandacue_url": "https://mandacue.com/words/%E8%B5%9B%E9%81%93"
+    },
+    {
+      "rank": 170,
+      "hanzi": "单词",
+      "pinyin": "dāncí",
+      "gloss_en": "vocabulary word",
+      "example_count": 99,
+      "mandacue_url": "https://mandacue.com/words/%E5%8D%95%E8%AF%8D"
+    },
+    {
+      "rank": 171,
+      "hanzi": "抖音",
+      "pinyin": "dǒuyīn",
+      "gloss_en": "Douyin (Chinese version of TikTok)",
+      "example_count": 99,
+      "mandacue_url": "https://mandacue.com/words/%E6%8A%96%E9%9F%B3"
+    },
+    {
+      "rank": 172,
+      "hanzi": "蓝色",
+      "pinyin": "lánsè",
+      "gloss_en": "blue",
+      "example_count": 99,
+      "mandacue_url": "https://mandacue.com/words/%E8%93%9D%E8%89%B2"
+    },
+    {
+      "rank": 173,
+      "hanzi": "冰淇淋",
+      "pinyin": "bīngqílín",
+      "gloss_en": "ice cream",
+      "example_count": 96,
+      "mandacue_url": "https://mandacue.com/words/%E5%86%B0%E6%B7%87%E6%B7%8B"
+    },
+    {
+      "rank": 174,
+      "hanzi": "绿",
+      "pinyin": "lǜ",
+      "gloss_en": "green",
+      "example_count": 96,
+      "mandacue_url": "https://mandacue.com/words/%E7%BB%BF"
+    },
+    {
+      "rank": 175,
+      "hanzi": "做成",
+      "pinyin": "zuòchéng",
+      "gloss_en": "to make into, to complete",
+      "example_count": 95,
+      "mandacue_url": "https://mandacue.com/words/%E5%81%9A%E6%88%90"
+    },
+    {
+      "rank": 176,
+      "hanzi": "蛋",
+      "pinyin": "dàn",
+      "gloss_en": "egg",
+      "example_count": 95,
+      "mandacue_url": "https://mandacue.com/words/%E8%9B%8B"
+    },
+    {
+      "rank": 177,
+      "hanzi": "传感器",
+      "pinyin": "chuángǎnqì",
+      "gloss_en": "sensor",
+      "example_count": 94,
+      "mandacue_url": "https://mandacue.com/words/%E4%BC%A0%E6%84%9F%E5%99%A8"
+    },
+    {
+      "rank": 178,
+      "hanzi": "勺",
+      "pinyin": "sháo",
+      "gloss_en": "spoon; spoonful",
+      "example_count": 94,
+      "mandacue_url": "https://mandacue.com/words/%E5%8B%BA"
+    },
+    {
+      "rank": 179,
+      "hanzi": "一杯",
+      "pinyin": "yībēi",
+      "gloss_en": "one cup",
+      "example_count": 93,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%80%E6%9D%AF"
+    },
+    {
+      "rank": 180,
+      "hanzi": "云端",
+      "pinyin": "yúnduān",
+      "gloss_en": "cloud (computing)",
+      "example_count": 93,
+      "mandacue_url": "https://mandacue.com/words/%E4%BA%91%E7%AB%AF"
+    },
+    {
+      "rank": 181,
+      "hanzi": "印度",
+      "pinyin": "yìndù",
+      "gloss_en": "India",
+      "example_count": 93,
+      "mandacue_url": "https://mandacue.com/words/%E5%8D%B0%E5%BA%A6"
+    },
+    {
+      "rank": 182,
+      "hanzi": "一篇",
+      "pinyin": "yīpiān",
+      "gloss_en": "one piece/article",
+      "example_count": 92,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%80%E7%AF%87"
+    },
+    {
+      "rank": 183,
+      "hanzi": "米兰",
+      "pinyin": "mǐlán",
+      "gloss_en": "Milan",
+      "example_count": 92,
+      "mandacue_url": "https://mandacue.com/words/%E7%B1%B3%E5%85%B0"
+    },
+    {
+      "rank": 184,
+      "hanzi": "为啥",
+      "pinyin": "wèishá",
+      "gloss_en": "why",
+      "example_count": 91,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%BA%E5%95%A5"
+    },
+    {
+      "rank": 185,
+      "hanzi": "某些",
+      "pinyin": "mǒuxiē",
+      "gloss_en": "certain",
+      "example_count": 91,
+      "mandacue_url": "https://mandacue.com/words/%E6%9F%90%E4%BA%9B"
+    },
+    {
+      "rank": 186,
+      "hanzi": "柠檬",
+      "pinyin": "níngméng",
+      "gloss_en": "lemon",
+      "example_count": 91,
+      "mandacue_url": "https://mandacue.com/words/%E6%9F%A0%E6%AA%AC"
+    },
+    {
+      "rank": 187,
+      "hanzi": "冲绳",
+      "pinyin": "chōngshéng",
+      "gloss_en": "Okinawa",
+      "example_count": 90,
+      "mandacue_url": "https://mandacue.com/words/%E5%86%B2%E7%BB%B3"
+    },
+    {
+      "rank": 188,
+      "hanzi": "并不",
+      "pinyin": "bìngbù",
+      "gloss_en": "not at all, by no means",
+      "example_count": 89,
+      "mandacue_url": "https://mandacue.com/words/%E5%B9%B6%E4%B8%8D"
+    },
+    {
+      "rank": 189,
+      "hanzi": "紫薇",
+      "pinyin": "zǐwēi",
+      "gloss_en": "Ziwei",
+      "example_count": 89,
+      "mandacue_url": "https://mandacue.com/words/%E7%B4%AB%E8%96%87"
+    },
+    {
+      "rank": 190,
+      "hanzi": "台词",
+      "pinyin": "táicí",
+      "gloss_en": "lines",
+      "example_count": 88,
+      "mandacue_url": "https://mandacue.com/words/%E5%8F%B0%E8%AF%8D"
+    },
+    {
+      "rank": 191,
+      "hanzi": "狼",
+      "pinyin": "láng",
+      "gloss_en": "wolf",
+      "example_count": 88,
+      "mandacue_url": "https://mandacue.com/words/%E7%8B%BC"
+    },
+    {
+      "rank": 192,
+      "hanzi": "哇塞",
+      "pinyin": "wāsāi",
+      "gloss_en": "wow",
+      "example_count": 87,
+      "mandacue_url": "https://mandacue.com/words/%E5%93%87%E5%A1%9E"
+    },
+    {
+      "rank": 193,
+      "hanzi": "类似于",
+      "pinyin": "lèisìyú",
+      "gloss_en": "similar to",
+      "example_count": 87,
+      "mandacue_url": "https://mandacue.com/words/%E7%B1%BB%E4%BC%BC%E4%BA%8E"
+    },
+    {
+      "rank": 194,
+      "hanzi": "设计师",
+      "pinyin": "shèjìshī",
+      "gloss_en": "designer",
+      "example_count": 87,
+      "mandacue_url": "https://mandacue.com/words/%E8%AE%BE%E8%AE%A1%E5%B8%88"
+    },
+    {
+      "rank": 195,
+      "hanzi": "美金",
+      "pinyin": "měijīn",
+      "gloss_en": "US dollar",
+      "example_count": 86,
+      "mandacue_url": "https://mandacue.com/words/%E7%BE%8E%E9%87%91"
+    },
+    {
+      "rank": 196,
+      "hanzi": "谢",
+      "pinyin": "xiè",
+      "gloss_en": "thank",
+      "example_count": 86,
+      "mandacue_url": "https://mandacue.com/words/%E8%B0%A2"
+    },
+    {
+      "rank": 197,
+      "hanzi": "轻轻",
+      "pinyin": "qīngqīng",
+      "gloss_en": "gently, lightly",
+      "example_count": 86,
+      "mandacue_url": "https://mandacue.com/words/%E8%BD%BB%E8%BD%BB"
+    },
+    {
+      "rank": 198,
+      "hanzi": "东南亚",
+      "pinyin": "dōngnányà",
+      "gloss_en": "Southeast Asia",
+      "example_count": 85,
+      "mandacue_url": "https://mandacue.com/words/%E4%B8%9C%E5%8D%97%E4%BA%9A"
+    },
+    {
+      "rank": 199,
+      "hanzi": "拜",
+      "pinyin": "bài",
+      "gloss_en": "bye",
+      "example_count": 85,
+      "mandacue_url": "https://mandacue.com/words/%E6%8B%9C"
+    },
+    {
+      "rank": 200,
+      "hanzi": "比特币",
+      "pinyin": "bǐtèbì",
+      "gloss_en": "bitcoin",
+      "example_count": 85,
+      "mandacue_url": "https://mandacue.com/words/%E6%AF%94%E7%89%B9%E5%B8%81"
+    }
+  ]
+}

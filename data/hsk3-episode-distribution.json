@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "snapshot_date": "2026-12-18",
+    "dictionary_generated_at": "2026-12-15T04:00:38.000Z",
+    "source_study_url": "https://mandacue.com/guides/hsk-3-0-spoken-frequency-study",
+    "total_episodes": 2304,
+    "video_episodes": 1734,
+    "podcast_episodes": 570,
+    "total_creators": 491,
+    "reading_books": 12,
+    "reading_chapters": 120,
+    "unique_headwords": 49745,
+    "total_senses": 49866,
+    "tier_a_headwords": 23991,
+    "tier_b_headwords": 25754,
+    "total_token_occurrences": 2905865
+  },
+  "distribution": [
+    {
+      "hsk_band": "HSK 1",
+      "band_slug": "hsk-1",
+      "clec_nov_2025_words": 299,
+      "total_episodes": 34,
+      "video_episodes": 23,
+      "podcast_episodes": 11,
+      "episode_share_pct": 1.48
+    },
+    {
+      "hsk_band": "HSK 2",
+      "band_slug": "hsk-2",
+      "clec_nov_2025_words": 498,
+      "total_episodes": 69,
+      "video_episodes": 38,
+      "podcast_episodes": 31,
+      "episode_share_pct": 2.99
+    },
+    {
+      "hsk_band": "HSK 3",
+      "band_slug": "hsk-3",
+      "clec_nov_2025_words": 992,
+      "total_episodes": 261,
+      "video_episodes": 159,
+      "podcast_episodes": 102,
+      "episode_share_pct": 11.33
+    },
+    {
+      "hsk_band": "HSK 4",
+      "band_slug": "hsk-4",
+      "clec_nov_2025_words": 1985,
+      "total_episodes": 628,
+      "video_episodes": 458,
+      "podcast_episodes": 170,
+      "episode_share_pct": 27.26
+    },
+    {
+      "hsk_band": "HSK 5",
+      "band_slug": "hsk-5",
+      "clec_nov_2025_words": 3574,
+      "total_episodes": 975,
+      "video_episodes": 755,
+      "podcast_episodes": 220,
+      "episode_share_pct": 42.32
+    },
+    {
+      "hsk_band": "HSK 6",
+      "band_slug": "hsk-6-plus",
+      "clec_nov_2025_words": 5360,
+      "total_episodes": 293,
+      "video_episodes": 258,
+      "podcast_episodes": 35,
+      "episode_share_pct": 12.72
+    },
+    {
+      "hsk_band": "HSK 7-9",
+      "band_slug": "hsk-6-plus",
+      "clec_nov_2025_words": "5360+",
+      "total_episodes": 44,
+      "video_episodes": 43,
+      "podcast_episodes": 1,
+      "episode_share_pct": 1.91
+    }
+  ]
+}
